@@ -1,4 +1,5 @@
 import {supabase} from '../utils/supabase';
+import NoteForm from './components/NoteForm';
 
 export default async function Home() {
   let notes = [];
@@ -48,6 +49,8 @@ export default async function Home() {
             <span className="text-xs font-mono text-neutral-400">Live Connection</span>
           </div>
         </header>
+
+        <NoteForm />
 
         {/* Notes Data Grid Integration */}
         {notes.length === 0 ? (
